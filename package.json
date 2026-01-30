@@ -1,0 +1,20 @@
+{
+  "name": "omegle-2.0",
+  "version": "1.0.0",
+  "description": "A secure, age-safe social discovery mobile app built with React Native (Expo) and Node.js.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "expo": "^54.0.32"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}
